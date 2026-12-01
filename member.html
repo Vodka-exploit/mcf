@@ -263,12 +263,13 @@ offices:[
   {p:"skafy",role:"President",since:"Juli 2026 (perkiraan)",desc:"Pimpinan pelaksana harian. Memimpin pengurus dan menjalankan kebijakan komunitas."},
   {p:"glip",role:"Vice President I",desc:"Wakil President. Membantu President dan menggantikannya bila berhalangan."},
   {p:"futuristic",role:"Vice President II",desc:"Wakil President. Membantu President dalam koordinasi pengurus dan program."}]},
- {group:"Secretariat",items:[
-  {p:"dzaki",role:"Secretary",temp:true,desc:"Mengelola administrasi, arsip, dan dokumentasi resmi MCF."}]},
  {group:"Deputies",items:[
   {p:"arka",role:"Deputy of Security",desc:"Menjaga keamanan komunitas dan menangani pelanggaran."},
   {p:"glip",role:"Deputy of Internal Affairs",temp:true,desc:"Mengurus urusan dalam MCF, seperti keanggotaan dan pembinaan anggota."},
-  {p:"futuristic",role:"Deputy of External Affairs",desc:"Mengurus hubungan MCF dengan komunitas dan pihak luar."}]}
+  {p:"futuristic",role:"Deputy of External Affairs",desc:"Mengurus hubungan MCF dengan komunitas dan pihak luar."}]},
+ {group:"Secretariat & Commission",items:[
+  {p:"dzaki",role:"Secretary",temp:true,desc:"Mengelola administrasi, arsip, dan dokumentasi resmi MCF."},
+  {p:"dzaki",role:"Commissioner",temp:true,desc:"Memegang jabatan komisioner di MCF."}]}
 ]};
 MCF.esc=function(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})};
 MCF.photo=function(p){return MCF.img[p.photo]||p.photo||""};
